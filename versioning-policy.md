@@ -2,15 +2,15 @@
 
 显示版本使用 `主版本.功能版本.修复版本`，构建号独立递增。
 
-当前源码：`pubspec.yaml` 中 `version: 1.12.2+11181`。
+当前源码：`pubspec.yaml` 中 `version: 1.12.3+11183`。
 
 | 平台 | 显示版本 | 构建号 |
 | --- | --- | --- |
 | iOS | CFBundleShortVersionString = 1.11.6 | CFBundleVersion = 11176 |
-| Android arm64-v8a | versionName = 1.12.2 | versionCode = 13181 |
+| Android arm64-v8a | versionName = 1.12.3 | versionCode = 13183 |
 | HarmonyOS | versionName = 1.11.6 | versionCode = 11176 |
 
-Android 拆分 ABI 的原生 versionCode 含架构偏移，不等于 Flutter 逻辑构建号；更新清单的 latestBuild 使用逻辑构建号 11181。以后发布应核验实际 APK 元数据与 App 的版本归一化逻辑。
+Android 拆分 ABI 的原生 versionCode 含架构偏移，不等于 Flutter 逻辑构建号；更新清单的 latestBuild 使用逻辑构建号 11183。以后发布应核验实际 APK 元数据与 App 的版本归一化逻辑。
 
 - 同一平台、同一分发架构的新版构建号必须高于旧版。
 - 同一显示版本重发也必须递增构建号，不能替换已发布附件。
